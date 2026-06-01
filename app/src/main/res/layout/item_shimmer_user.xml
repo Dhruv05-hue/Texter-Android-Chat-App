@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:padding="12dp">
+
+    <!-- Circle placeholder for profile -->
+    <View
+        android:id="@+id/shimmer_profile"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/shimmer_bg_circle"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Rectangle placeholder for username -->
+    <View
+        android:id="@+id/shimmer_name"
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/shimmer_bg_rounded"
+        app:layout_constraintStart_toEndOf="@id/shimmer_profile"
+        app:layout_constraintTop_toTopOf="@id/shimmer_profile"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Smaller rectangle for last message -->
+    <View
+        android:id="@+id/shimmer_message"
+        android:layout_width="120dp"
+        android:layout_height="12dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/shimmer_bg_rounded"
+        app:layout_constraintStart_toEndOf="@id/shimmer_profile"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_name"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
